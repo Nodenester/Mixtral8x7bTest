@@ -1,0 +1,25 @@
+## .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+
+## NuGet
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+## Model files
+*.gguf
+*.bin
+*.safetensors
+
+## OS
+Thumbs.db
+.DS_Store
